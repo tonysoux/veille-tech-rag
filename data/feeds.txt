@@ -1,0 +1,15 @@
+https://aws.amazon.com/blogs/machinelearning/feed/
+https://googleaiblog.blogspot.com/atom.xml
+https://blogs.nvidia.com/feed/
+https://learnopencv.com/feed
+https://zbigatron.com/feed
+https://opencv.org/feed
+https://www.ldv.co/blog?format=RSS
+https://blog.xiris.com/blog/rss.xml
+https://computervisionblog.wordpress.com/feed/
+https://blogs.nvidia.com/blog/tag/computer-vision/feed/
+https://www.analyticsvidhya.com/blog/category/computer-vision/feed/
+https://blog.roboflow.com/rss/
+https://openai.com/news/rss.xml
+https://www.microsoft.com/en-us/research/feed/
+https://news.mit.edu/rss/research
