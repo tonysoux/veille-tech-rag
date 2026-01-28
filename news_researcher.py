@@ -50,7 +50,7 @@ def ask_ollama(article_title, article_summary):
     
     try:
         response = requests.post(OLLAMA_URL, json=payload, timeout=300)
-        #print(f"DEBUG RAW RESPONSE: {response.text}")
+        
 
         result_json = response.json()
         final_text = result_json.get('response', "").strip()
